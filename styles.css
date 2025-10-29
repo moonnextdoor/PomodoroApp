@@ -1,0 +1,94 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: rgb(51, 44, 44);
+}
+
+.container {
+    background: transparent;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.timer-display {
+    font-size: 4rem;
+    margin: 20px;
+    color: white;
+}
+
+.mode-buttons, .controls {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.mode-buttons {
+    background-color: transparent;
+}
+
+.controls {
+    background-color: transparent;
+    color: #fff;
+}
+
+.common {
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    padding: 20px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+#start-btn {
+    background-color: green;
+    color: #fff;
+}
+
+#pause-btn {
+    background-color: yellow;
+    color: black;
+}
+
+#reset-btn {
+    background-color: red;
+    color: white;
+}
+
+#pomodoro-btn:hover {
+    background-color: red;
+    color: #fff;
+}
+
+#short-break-btn:hover {
+    background-color: rgb(16, 16, 194);
+    color: #fff;
+}
+
+#long-break-btn:hover {
+    background-color: rgb(187, 38, 187);
+    color: #fff;
+}
+
+.active {
+    background-color: #fff;
+}
+
+button:active {
+    transform: scale(0.95);
+    filter: brightness(0.9);
+    transition: transform 0.1s, filter 0.1s;
+}
+
+button {
+    transition: background-color 0.2s, color 0.2s, transform 0.1s;
+}
